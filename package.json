@@ -1,0 +1,23 @@
+{
+  "name": "playwright-mcp",
+  "version": "1.0.0",
+  "description": "MCP server with Playwright browser automation tools",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "scrape": "tsc && node dist/scrape.js",
+    "scrape:mealtypes": "tsc && node dist/scrape-mealtypes.js",
+    "scrape:burgerking": "tsc && node dist/tasterover_comps/scrape-burger-king.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "playwright": "^1.49.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
